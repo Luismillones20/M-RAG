@@ -1,0 +1,37 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "ES2021",
+    "lib": ["ES2021"],
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["*"],
+      "@auth/*": ["auth/*"],
+      "@companies/*": ["companies/*"],
+      "@users/*": ["users/*"],
+      "@documents/*": ["documents/*"],
+      "@ingestion/*": ["ingestion/*"],
+      "@search/*": ["search/*"],
+      "@conversations/*": ["conversations/*"],
+      "@audit/*": ["audit/*"],
+      "@dashboard/*": ["dashboard/*"],
+      "@common/*": ["common/*"]
+    },
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "allowSyntheticDefaultImports": true,
+    "moduleResolution": "node"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "test", "**/*spec.ts"]
+}
